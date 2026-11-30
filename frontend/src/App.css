@@ -1,0 +1,11 @@
+main {
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.error {
+  color: #b00020;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
